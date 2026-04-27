@@ -1,3 +1,7 @@
+//The code is hard to test because of randomness. We can eliminate the randomness from diceHandValue, to make it easy to test, but we still need to test the diceRoll function.
+//diceRoll I guess could be tested with invariants such as with many throws, every number appears at least once, and no other numbers appear.
+
+
 function diceRoll() {
   const min = 1;
   const max = 6;
