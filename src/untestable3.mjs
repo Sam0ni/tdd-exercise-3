@@ -1,3 +1,6 @@
+//Here the hard coding of readFile into the function makes it hard to test, since file system is included in the tests.
+//The readFile function could probably be injected in the main function call, and the return value could be hard coded in the tests.
+
 import { readFile } from "node:fs/promises";
 import { parse } from "csv-parse/sync";
 
