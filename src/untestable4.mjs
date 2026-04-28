@@ -1,3 +1,6 @@
+//The code uses same database for tests and production, so that needs to be addressed.
+//I guess the easiest way would be to have different enviroment variables for tests
+
 import argon2 from "@node-rs/argon2";
 import pg from "pg";
 
