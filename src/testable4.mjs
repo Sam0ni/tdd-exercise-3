@@ -17,8 +17,8 @@ export class PostgresUserDao {
     this.db = new pg.Pool(configuration);
   }
 
-  close() {
-    this.db.end();
+  async close() {
+    await this.db.end();
   }
 
   #rowToUser(row) {
